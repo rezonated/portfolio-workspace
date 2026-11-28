@@ -1,0 +1,43 @@
+# Builds the Hugo site and publishes it to rezonated.github.io, which GitHub Pages serves at
+# rezonated.net. Runs on every push to main, including the Voxel Hero Editor builds that
+# rezonated/voxel-hero pushes into static/voxel-hero.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/checkout@v4
+        with:
+          repository: rezonated/rezonated.github.io
+          ssh-key: ${{ secrets.PAGES_DEPLOY_KEY }}
+          path: site-output
+      - name: Install Hugo 0.147.8 extended
+        run: |
+          curl -sSL -o "$RUNNER_TEMP/hugo.deb" https://github.com/gohugoio/hugo/releases/download/v0.147.8/hugo_extended_0.147.8_linux-amd64.deb
+          sudo dpkg -i "$RUNNER_TEMP/hugo.deb"
+      - name: Build
+        run: hugo --gc --minify --destination site-output
+      - name: Publish
+        working-directory: site-output
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Auto-deploy: Automated Hugo deploy of portfolio-workspace ${GITHUB_SHA::7}"
+          git push -q origin HEAD:main
