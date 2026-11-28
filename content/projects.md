@@ -4,6 +4,7 @@ description: "A list of my past and current projects"
 hideHeader: true
 hideBackToTop: true
 hidePagination: true
+disableComment: true
 ---
 
 A list of my past and current projects:

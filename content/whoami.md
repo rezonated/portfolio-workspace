@@ -4,6 +4,7 @@ description: "Know a bit about myself personally"
 hideHeader: true
 hideBackToTop: true
 hidePagination: true
+disableComment: true
 ---
 
 Wow you found this page! 

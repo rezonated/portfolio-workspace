@@ -3,6 +3,7 @@ title: "V's Personal Interview Preparation Note"
 description: "A little bit about everything that I have gained and has been useful so far"
 hideHeader: true
 hidePagination: true
+disableComment: true
 readTime: true
 toc: true
 ---
