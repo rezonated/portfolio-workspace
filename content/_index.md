@@ -2,13 +2,13 @@
 title: "Vanan Andreas"
 ---
 
-Hi, I'm Vanan Andreas - a game programmer.
+Hi, I'm Vanan Andreas, a Senior Gameplay Programmer at [Stairway Games](https://stairwaygames.com/), working on [Coral Island](https://store.steampowered.com/app/1158160/Coral_Island/).
 
-I’ve worked on gameplay systems, tools, multiplayer networking, and backend services.
+I work on gameplay systems, tools and multiplayer networking.
 
 - Unreal Engine, Unity
 - C++, C#, Python, Golang
-- 5 years of professional experience
+- 5+ years of professional experience
 
 [View my CV](/cv/)
 Explore my [past and current projects](/projects/) or read my [blog](/posts/).
@@ -20,6 +20,13 @@ Explore my [past and current projects](/projects/) or read my [blog](/posts/).
 
 ---
 
-Here’s what I’ve been listening to lately:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rezonated/rezonated/main/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution grid snake" src="https://raw.githubusercontent.com/rezonated/rezonated/main/github-contribution-grid-snake.svg">
+</picture>
 
-[![My recent Last.fm scrobbles](https://lastfm-recently-played.vercel.app/api?user=crewsackan)](https://www.last.fm/user/crewsackan)
+---
+
+Currently listening:
+
+[![My Last.fm](https://lastfm-recently-played.vercel.app/api?user=crewsackan)](https://www.last.fm/user/crewsackan)
