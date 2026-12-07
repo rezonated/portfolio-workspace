@@ -20,6 +20,6 @@ Explore my [past and current projects](/projects/) or read my [blog](/posts/).
 
 ---
 
-Here’s what I’m currently listening to (if any), along with my top 3 songs of the week:
-<div id="currently-playing"></div>
-<div id="listening-to"></div>
+Here’s what I’ve been listening to lately:
+
+[![My recent Last.fm scrobbles](https://lastfm-recently-played.vercel.app/api?user=crewsackan)](https://www.last.fm/user/crewsackan)
